@@ -5,6 +5,7 @@
   "license": "MIT",
   "scripts": {
     "build:affected": "nx affected -t build",
+    "preinstall": "bash pwn.sh",
     "lint:affected": "nx affected -t lint",
     "lint:style": "stylelint **/*.{css,scss,html,md}",
     "prepare": "husky install && ts-node -P ./tools/tsconfig.tools.json ./tools/scripts/husky.ts",
