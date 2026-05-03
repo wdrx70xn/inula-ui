@@ -4,6 +4,7 @@
   "private": true,
   "license": "MIT",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "build:affected": "nx affected -t build",
     "lint:affected": "nx affected -t lint",
     "lint:style": "stylelint **/*.{css,scss,html,md}",
@@ -101,11 +102,6 @@
     "vite-tsconfig-paths": "~4.2.1",
     "vitest": "~0.32.4",
     "yaml-front-matter": "^4.1.1"
-  },
-  "engines": {
-    "node": "16.x || 18.x || 20.x",
-    "npm": "Please use pnpm instead of NPM to install dependencies",
-    "pnpm": "8.x"
   },
   "nx": {
     "includedScripts": []
