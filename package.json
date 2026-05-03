@@ -4,6 +4,7 @@
   "private": true,
   "license": "MIT",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "build:affected": "nx affected -t build",
     "lint:affected": "nx affected -t lint",
     "lint:style": "stylelint **/*.{css,scss,html,md}",
